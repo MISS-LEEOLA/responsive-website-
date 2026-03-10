@@ -1,0 +1,79 @@
+body{
+    font-family: arial, sans-serif;
+    margin:0px;
+    padding:0px;
+}
+/* Header */
+header{
+    display:flex;
+    text-align: center;
+    justify-content: space-between;
+    padding: 15px;
+}
+.logo img{
+    height:60px;
+    width:100px ;
+}
+.contact-info span i{
+    color:#6D001A;
+    justify-content: space-between;
+}
+.social-icons a i{
+    color:#6D001A;
+}
+social icons a i:hover{
+    color:aquamarine
+}
+/* Navigation bar */
+nav{
+    display: flex;
+    justify-content: center;
+    padding:10px;
+    align-items: center;
+    background-color: #6D001A;
+}
+.nav links ul{
+    display:flex;
+    list-style:none;
+}
+.nav links a{
+    color: #fff;
+    text-decoration: none;
+    padding:10px;
+}
+.nav links a:hover{
+    border: 2px solid white;
+    padding:10px;
+}
+.search i{
+    color:white;
+}
+.search i:hover{
+    color: aqua;
+}
+
+}
+nav a{
+    color:#fff;
+    text-decoration: none;
+}
+nav a:hover{
+    padding:7px;
+    border-bottom:3px solid red
+}
+/* Responsive design for Header section */
+@media screen and (max-width: 600px){
+    nav{
+    flex-direction: column;
+    }
+}
+.nav-links ul{
+    display: flex;
+    flex-direction: column;
+}
+/*hero section*/
+#hero {
+    background-image:url("lee.jpg");
+    height:150vh;
+}
+    
